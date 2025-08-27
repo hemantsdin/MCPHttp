@@ -5,3 +5,8 @@
 /obj
 /bin/Debug/net8.0
 /.vs/MCP
+/bin/Release/net8.0
+/.vs/ProjectEvaluation
+/.vscode
+/publish_output
+/app.zip
